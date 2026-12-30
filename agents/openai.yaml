@@ -1,0 +1,7 @@
+interface:
+  display_name: "验箱部每周双例会生成"
+  short_description: "按规则自动抽取、打乱并改写验箱部每周业务操作(10条)与安全生产(8条)会议内容"
+  brand_color: "#1B365D"
+  default_prompt: "给我发一份会议内容"
+policy:
+  allow_implicit_invocation: true
